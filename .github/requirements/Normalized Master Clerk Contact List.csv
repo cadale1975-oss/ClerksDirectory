@@ -1,0 +1,620 @@
+CountyNumber,CountyName,Category,HeadingType,Name,Email,Phone
+01,Ada County,COV,Court Clerk,Christine Sweet,csweet@ada.idcourts.gov,
+01,Ada County,COV,Court Supervisor,Margaret Smith,msmith@ada.idcourts.gov,
+01,Ada County,COV,Court Clerk,Lory Ketchum,lketchum@ada.idcourts.gov,
+01,Ada County,5B,Court Clerk,Shalya Castillon,courtarrestdesk@ada.idcourts.gov,(208) 287-6923
+01,Ada County,5B,Court Clerk,Jennifer Rodriguez,courtarrestdesk@ada.idcourts.gov,(208) 287-6978
+01,Ada County,5B,Court Clerk,Shoshone Adams,courtarrestdesk@ada.idcourts.gov,(208) 287-6946
+01,Ada County,Shielded Records,Court Clerk,Christine Sweet,csweet@ada.idcourts.gov,
+01,Ada County,Shielded Records,Court Clerk,Margaret Smith,msmith@ada.idcourts.gov,
+01,Ada County,Shielded Records,Court Clerk,Lory Ketchum,lketchum@ada.idcourts.gov,
+01,Ada County,Shielded Records,Court Clerk,Shalya Castillon,,(208) 287-6923
+01,Ada County,Shielded Records,Court Clerk,Jennifer Rodriguez,,(208) 287-6978
+01,Ada County,Shielded Records,Court Clerk,Shoshone Adams,,(208) 287-6946
+01,Ada County,Shielded Records,Court Clerk,Kara Killeen,,
+01,Ada County,Shielded Records,Court Clerk,Brenda Ruckdashel,,
+01,Ada County,Treatment Court (TxC),,,,
+01,Ada County,Juvenile Rule 10,Court Clerk,Kara Killeen,juvenileclerks@adacounty.id.gov,(208) 577-4861
+01,Ada County,Juvenile Rule 10,Juvenile Probation,,acjcsprobationadminteam@adacounty.id.gov,
+01,Ada County,Juvenile Rule 10,Juvenile Public Defender,,publicdefenderjuvenile@adacounty.id.gov,
+01,Ada County,Juvenile Rule 10,Juvenile Prosecutor,,ACPOCourtDocs-Juv@adacounty.id.gov,
+01,Ada County,Juvenile Rule 10,IDHW Region,,reg4cmhlegaldocs@dhw.idaho.gov,
+02,Adams County,COV,Court Clerk,Katie Vanderlinden,kvander@adams.idcourts.gov,
+02,Adams County,COV,Court Clerk,Tara Horton,thorton@adams.idcourts.gov,
+02,Adams County,5B,Court Clerk,Katie Vanderlinden,kvander@adams.idcourts.gov,(208) 253-4104
+02,Adams County,Shielded Records,Court Clerk,Katie Vanderlinden,kvander@adams.idcourts.gov,(208) 253-4104
+02,Adams County,Shielded Records,Court Clerk,Tara Horton,thorton@adams.idcourts.gov,(208) 253-4104
+02,Adams County,Treatment Court (TxC),Tri County Court Clerk,Mirna Martin,mmartin@payette.idcourts.gov,
+02,Adams County,Juvenile Rule 10,Court Clerk,Katie Vanderlinden,kvander@adams.idcourts.gov,(208) 253-4104
+02,Adams County,Juvenile Rule 10,Juvenile Probation,,bwarner@adams.idcourts.gov,
+02,Adams County,Juvenile Rule 10,Juvenile Public Defender,Nicholas Erekson,nick@ereksonlawoffice.com ,
+02,Adams County,Juvenile Rule 10,Juvenile Public Defender,Aaron Hooper,aaron@hoopermitchell.com ,
+02,Adams County,Juvenile Rule 10,Juvenile Prosecutor,,,
+02,Adams County,Juvenile Rule 10,IDHW Region,,,
+03,Bannock County,COV,Court Clerk,Brandy Peck,bpeck@bannock.idcourts.gov,
+03,Bannock County,5B,Court Clerk,Nicole Campbell,ncampbell@bannock.idcourts.gov,(208) 236-7351
+03,Bannock County,5B,Court Clerk,Noelia Pineda,npineda@bannock.idcourts.gov,(208) 236-7351
+03,Bannock County,5B,Court Clerk,Brandy Peck,bpeck@bannock.idcourts.gov,(208) 236-7351
+03,Bannock County,Shielded Records,Court Clerk,Nicole Campbell,ncampbell@bannock.idcourts.gov,(208) 236-7351
+03,Bannock County,Shielded Records,Court Clerk,Noelia Pineda,npineda@bannock.idcourts.gov,(208) 236-7351
+03,Bannock County,Shielded Records,Court Clerk,Brandy Peck,bpeck@bannock.idcourts.gov,(208) 236-7351
+03,Bannock County,Treatment Court (TxC),Family & Veterans Court Clerk,Connie Flatten,cflatten@idcourts.net,208-223-4929
+03,Bannock County,Juvenile Rule 10,Court Clerk,Cathy Dancliff,cdancliff@bannock.idcourts.gov,(208) 234-1088
+03,Bannock County,Juvenile Rule 10,Juvenile Probation,Kami Larsen,Kamil@bannockcounty.us,
+03,Bannock County,Juvenile Rule 10,Juvenile Public Defender,Mandy Pledger,mandy.pledger@spd.idaho.gov,
+03,Bannock County,Juvenile Rule 10,Juvenile Prosecutor,Kelsey Larson,Larson-Kelseyb@bannockcounty.us,
+03,Bannock County,Juvenile Rule 10,IDHW Region,,,
+04,Bear Lake County,COV,Court Clerk,Sarah Cottle,sarah@bearlake.idcourts.gov,
+04,Bear Lake County,5B,Court Clerk,Sarah Cottle,sarah@bearlake.idcourts.gov,(208) 847-2155
+04,Bear Lake County,Shielded Records,Court Clerk,Sarah Cottle,sarah@bearlake.idcourts.gov,(208) 847-2155
+04,Bear Lake County,Treatment Court (TxC),South County Coodinator,Kathy Stibal,Kstibal@bearlake.idcourt.gov,208-847-5175
+04,Bear Lake County,Juvenile Rule 10,Court Clerk,Sarah Cottle,sarah@bearlake.idcourts.gov,(208) 847-2155
+04,Bear Lake County,Juvenile Rule 10,Juvenile Probation,,rharper@bearlakecounty.id.gov,
+04,Bear Lake County,Juvenile Rule 10,Juvenile Public Defender,,scrissjames@gmail.com,
+04,Bear Lake County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@bearlakecounty.id.gov,
+04,Bear Lake County,Juvenile Rule 10,Juvenile Prosecutor,,angphelps@bearlakecounty.id.gov,
+04,Bear Lake County,Juvenile Rule 10,IDHW Region,,,
+05,Benewah County,COV,Court Clerk,Deanna Bramblett,dbramblett@benewah.idcourts.net,
+05,Benewah County,COV,Court Clerk,Sheena Weaver,SWeaver@benewah.idcourts.net,
+05,Benewah County,COV,Court Clerk,Stacy Bradbury,SBradbury@benewah.idcourts.net,
+05,Benewah County,COV,Court Clerk,Angela Lounsbury,ALounsbury@benewah.idcourts.net,
+05,Benewah County,5B,Court Clerk,Angela Lounsbury,ALounsbury@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,5B,Court Clerk,Stacy Bradbury,SBradbury@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Treatment Court (TxC),Court Clerk,Angela Lounsbury,alounsbury@benewah.idcourts.net,
+05,Benewah County,Shielded Records,Court Clerk,Deanna Bramblett,dbramblett@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Shielded Records,Court Clerk,Sheena Weaver,SWeaver@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Shielded Records,Court Clerk,Stacy Bradbury,SBradbury@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Shielded Records,Court Clerk,Angela Lounsbury,ALounsbury@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Juvenile Rule 10,Court Clerk,Elected Clerk Deanna Bramblett,dbramblett@benewah@idcourts.net,(208) 245-3241
+05,Benewah County,Juvenile Rule 10,Court Clerk,Sheena Weaver,SWeaver@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Juvenile Rule 10,Court Clerk,Angela Lounsbury,ALounsbury@benewah.idcourts.net,(208) 245-3241
+05,Benewah County,Juvenile Rule 10,Juvenile Probation,Emily Gleason,egleason@benewahcounty.org,
+05,Benewah County,Juvenile Rule 10,Juvenile Public Defender,Clayton Andersen,claytonlaw1801@gmail.com,
+05,Benewah County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@benewahcounty.org,
+05,Benewah County,Juvenile Rule 10,IDHW Region,,reg1odyssey@dhw.idaho.gov,
+06,Bingham County,COV,Court Clerk,Joni Murphy,jmurphy@bingham.idcourts.gov,
+06,Bingham County,COV,Court Clerk,Lindsay Grimm,lgrimm@bingham.idcourts.gov,
+06,Bingham County,COV,Court Clerk,Brandee Cammack,bcammack@bingham.idcourts.gov,
+06,Bingham County,COV,Court Clerk,Donna Brimhall,dbrimhall@bingham.idcourts.gov,
+06,Bingham County,5B,Court Clerk,Jenny Smith,magistratecriminal@bingham.idcourts.gov,(208) 684-6253
+06,Bingham County,5B,Court Clerk,Carla Bennett,magistratecriminal@bingham.idcourts.gov,(208) 782-3128
+06,Bingham County,5B,Court Clerk,Teresa Ashley,magistratecriminal@bingham.idcourts.gov,(208) 782-3126
+06,Bingham County,Shielded Records,Court Clerk,Joni Murphy,jmurphy@bingham.idcourts.gov,
+06,Bingham County,Shielded Records,Court Clerk,Lindsay Grimm,lgrimm@bingham.idcourts.gov,
+06,Bingham County,Shielded Records,Court Clerk,Brandee Cammack,bcammack@bingham.idcourts.gov,
+06,Bingham County,Shielded Records,Court Clerk,Donna Brimhall,dbrimhall@bingham.idcourts.gov,
+06,Bingham County,Shielded Records,Court Clerk,Jenny Smith,,(208) 684-6253
+06,Bingham County,Shielded Records,Court Clerk,Carla Bennett,,(208) 782-3128
+06,Bingham County,Shielded Records,Court Clerk,Teresa Ashley,,(208) 782-3126
+06,Bingham County,Treatment Court (TxC),Court Clerk,Tori Lambert,tlambert@bingham.idcourts.gov,208-782-3118
+06,Bingham County,Juvenile Rule 10,Court Clerk,Brenda Gay,bgay@bingham.idcourts.gov,(208) 782-3119
+06,Bingham County,Juvenile Rule 10,Juvenile Probation,Mark Gough,mgough@bingham.idcourts.gov,
+06,Bingham County,Juvenile Rule 10,Juvenile Public Defender,,cannonlawpa@gmail.com,
+06,Bingham County,Juvenile Rule 10,Juvenile Prosecutor,,inbox.pros@binghamid.gov,
+06,Bingham County,Juvenile Rule 10,IDHW Region,,Reg6FACS@dhw.idaho.gov,
+07,Blaine County,COV,Court Clerk,Andrea Logan,alogan@blaine.idcourts.gov,
+07,Blaine County,COV,Court Clerk,Heidi Schiers,hschiers@blaine.idcourts.gov,
+07,Blaine County,5B,,Andrea Logan,alogan@blaine.idcourts.gov,(208) 788-5521
+07,Blaine County,5B,,Heidi Schiers,hschiers@blaine.idcourts.gov,(208) 788-5521
+07,Blaine County,Shielded Records,,Andrea Logan,alogan@blaine.idcourts.gov,(208) 788-5521
+07,Blaine County,Shielded Records,,Heidi Schiers,hschiers@blaine.idcourts.gov,(208) 788-5521
+07,Blaine County,Treatment Court (TxC),Drug / DUI / Mental Court Clerk,Yessenia Lopez,ylopez@blaine.idcourts.gov,
+07,Blaine County,Juvenile Rule 10,Court Clerk,Bronwyn May,bmay@blaine.idcourts.gov,(208) 788-5521
+07,Blaine County,Juvenile Rule 10,Court Clerk,Heidi Schiers,hschiers@blaine.idcourts.gov,(208) 788-5521
+07,Blaine County,Juvenile Rule 10,Juvenile Probation,,blainecountyprobation@co.blaine.id.us,
+07,Blaine County,Juvenile Rule 10,Juvenile Public Defender,,spdblaineEserve@spd.idaho.gov,
+07,Blaine County,Juvenile Rule 10,Juvenile Prosecutor,,blainecountyprosecutor@co.blaine.id.us,
+07,Blaine County,Juvenile Rule 10,IDHW Region,,R5legals@dhw.idaho.gov,
+08,Boise County,COV,Court Clerk,Angel O’Brien,AOBrien@boise.idcourts.net,(208) 392-4452
+08,Boise County,5B,Court Clerk,Angel O'Brien,AOBrien@boise.idcourts.net,(208) 392-4452
+08,Boise County,Shielded Records,Court Clerk,Angel O’Brien,AOBrien@boise.idcourts.net,(208) 392-4452
+08,Boise County,Shielded Records,Court Clerk,Angel O’Brien,AOBrien@boise.idcourts.net,(208) 392-4452
+08,Boise County,Treatment Court (TxC),Court Clerk,Angel O'Brian,Aobrien@boise.idcourts.net,
+08,Boise County,Juvenile Rule 10,Court Clerk,Staci Baumhoff,SBaumhoff@boise.idcourts.net,(208) 392-4452
+08,Boise County,Juvenile Rule 10,Juvenile Probation,,aleader@co.boise.id.us,
+08,Boise County,Juvenile Rule 10,Juvenile Public Defender,,admin@chastainlaw.net,
+08,Boise County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@co.boise.id.us,
+08,Boise County,Juvenile Rule 10,IDHW Region,,,
+09,Bonner County,COV,Court Clerk,Charlene Krames,ckrames@bonner.idcourts.gov,
+09,Bonner County,COV,Court Clerk,Joette Hendrickson,jhendrickson@bonner.idcourts.gov,
+09,Bonner County,5B,Court Clerk,Charlene Krames,ckrames@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,5B,Court Clerk,Elizabeth Altares,ealtares@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,Shielded Records,Court Clerk,Charlene Krames,ckrames@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,Shielded Records,Court Clerk,Elizabeth Altares,ealtares@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,Shielded Records,Court Clerk,Joette Hendrickson,jhendrickson@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,Treatment Court (TxC),,,,
+09,Bonner County,Juvenile Rule 10,Court Clerk,Charlene Krames,ckrames@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,Juvenile Rule 10,Court Clerk,Elizabeth Altares,ealtares@bonner.idcourts.gov,(208) 265-1432
+09,Bonner County,Juvenile Rule 10,Juvenile Probation,,jsefile@bonnercountyid.gov,
+09,Bonner County,Juvenile Rule 10,Juvenile Public Defender,,spdbonnereserve@spd.idaho.gov,
+09,Bonner County,Juvenile Rule 10,Juvenile Prosecutor,,prosefile@bonnercoid.gov,
+09,Bonner County,Juvenile Rule 10,IDHW Region,,,
+10,Bonneville County,COV,Court Clerk,Maria Padilla,mpadilla@bonneville.idcourts.gov,
+10,Bonneville County,5B,Court Clerk,Elisha Foster,citedocs@bonneville.idcourts.gov,(208) 529-1350
+10,Bonneville County,5B,Court Clerk,Angelica Linares,citedocs@bonneville.idcourts.gov,(208) 529-1350
+10,Bonneville County,Shielded Records,Court Clerk,Elisha Foster,,(208) 529-1350
+10,Bonneville County,Shielded Records,Court Clerk,Angelica Linares,,(208) 529-1350
+10,Bonneville County,Shielded Records,Court Clerk,Maria Padilla,mpadilla@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),YAC Court,Skylee Hays,shays@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Family Drug Court,Cecilia Favela, cfavela@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Solutions Court,Linda Newton,lnewton@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Juvenile Drug Court,Linda Newton,lnewton@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Felony Drug Court,Cora Earley,cearley@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Wood Court,Suzanne Sibbett,ssibbett@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Veterans Court,Suzanne Sibbett ,ssibbett@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Domestic Violence Court ,Amanda Judy,ajudy@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Mental Health Court ,Tamra Egan ,tegan@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),JMP Court,Linda Newton,lnewton@bonneville.idcourts.gov,
+10,Bonneville County,Treatment Court (TxC),Misdemeanor Drug Court ,Heather Hustad,hhustad@bonneville.idcourts.gov,
+10,Bonneville County,Juvenile Rule 10,Court Clerk,Linda Newton,lnewton@bonneville.idcourts.gov,(208) 529-1350
+10,Bonneville County,Juvenile Rule 10,Juvenile Probation,,cpotter@bonnevillecountyidaho.gov,
+10,Bonneville County,Juvenile Rule 10,Juvenile Public Defender,,spdbonnevilleeserve@spd.idaho.gov,
+10,Bonneville County,Juvenile Rule 10,Juvenile Prosecutor,,bcprosecutoricourt@bonnevillecountyidaho.gov,
+10,Bonneville County,Juvenile Rule 10,IDHW Region,,,
+11,Boundary County,COV,Court Clerk,Della Armstrong,darmstrong@boundary.idcourts.gov,
+11,Boundary County,5B,Court Clerk,Della Armstrong,darmstrong@boundary.idcourts.gov,(208) 267-5504
+11,Boundary County,Shielded Records,Court Clerk,Della Armstrong,darmstrong@boundary.idcourts.gov,(208) 267-5504
+11,Boundary County,Shielded Records,Court Clerk,Della Armstrong,darmstrong@boundary.idcourts.gov,(208) 267-5504
+11,Boundary County,Treatment Court (TxC),Drug Court Clerk,Della Armstrong,darmstrong@boundary.idcourts.gov,(208) 267-5504
+11,Boundary County,Treatment Court (TxC),Coordinator,Alisa Walker ,awalker@boundarycountyid.org,(208) 267-7983
+11,Boundary County,Juvenile Rule 10,Court Clerk,Della Armstrong,darmstrong@boundary.idcourts.gov,(208) 267-5504
+11,Boundary County,Juvenile Rule 10,Juvenile Probation,,probation@boundarycountyid.org,
+11,Boundary County,Juvenile Rule 10,Juvenile Public Defender,,spdbonnereserve@spd.idaho.gov,
+11,Boundary County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@boundarycountyid.org,
+11,Boundary County,Juvenile Rule 10,IDHW Region,,Reg1Odyssey@dhw.idaho.gov,
+12,Butte County,COV,Court Clerk,Shelbi Carey,scarey@butte.idcourts.gov,(208) 527-8259
+12,Butte County,COV,Court Clerk,Cassie Haralson,charalson@butte.idcourts.gov,(208) 527-8259
+12,Butte County,5B,Court Clerk,Shelbi Carey,scarey@butte.idcourts.gov,(208) 527-8259
+12,Butte County,5B,Court Clerk,Cassie Haralson,charalson@butte.idcourts.gov,(208) 527-8259
+12,Butte County,Shielded Records,Court Clerk,Shelbi Carey,scarey@butte.idcourts.gov,(208) 527-8259
+12,Butte County,Treatment Court (TxC),Court Clerk,Shelbi Carey,scarey@butte.idcourts.gov,(208) 527-8259
+12,Butte County,Juvenile Rule 10,Court Clerk,Shelbi Carey,scarey@butte@idcourts.gov,(208) 527-8259
+12,Butte County,Juvenile Rule 10,Juvenile Probation,Jeff Simpson,jsimpson@buttecountyid.us,
+12,Butte County,Juvenile Rule 10,Juvenile Public Defender,,spdbutteeserve@spd.idaho.gov,
+12,Butte County,Juvenile Rule 10,Juvenile Prosecutor,Steve Stephens,steve@stephensidaho.com,
+12,Butte County,Juvenile Rule 10,IDHW Region,,R7Legals@dhw.idaho.gov,
+13,Camas County,COV,Court Clerk,Brianna Walter,clerk@camas.idcourts.gov,
+13,Camas County,5B,Court Clerk,Brianna Walter,clerk@camas.idcourts.gov,(208) 764-2242
+13,Camas County,Shielded Records,Court Clerk,Brianna Walter,clerk@camas.idcourts.gov,(208) 764-2242
+13,Camas County,Treatment Court (TxC),Court Clerk,,,
+13,Camas County,Juvenile Rule 10,Court Clerk,Brianna Walter,clerk@camas.idcourts.gov,(208) 764-2242
+13,Camas County,Juvenile Rule 10,Juvenile Probation,,,
+13,Camas County,Juvenile Rule 10,Juvenile Public Defender,,,
+13,Camas County,Juvenile Rule 10,Juvenile Prosecutor,,,
+13,Camas County,Juvenile Rule 10,IDHW Region,,,
+14,Canyon County,COV,Court Clerk,Jess Urresti,jess.urresti@canyoncounty.id.gov,
+14,Canyon County,COV,Court Clerk,Ashley Latham,Ashley.latham@canyoncounty.id.gov,
+14,Canyon County,5B,Court Clerk,Jess Urresti,courtcriminal@canyoncounty.id.gov,(208) 454-6894
+14,Canyon County,5B,Court Clerk,Betty-Jo Hatfield,courtcriminal@canyoncounty.id.gov,(208) 454-7575
+14,Canyon County,Shielded Records,Court Clerk,Jess Urresti,jess.urresti@canyoncounty.id.gov,(208) 454-6894
+14,Canyon County,Shielded Records,Court Clerk,Ashley Latham,Ashley.latham@canyoncounty.id.gov,(208) 454-7575
+14,Canyon County,Shielded Records,Court Clerk,Jess Urresti,courtcriminal@canyoncounty.id.gov,(208) 454-6894
+14,Canyon County,Shielded Records,Court Clerk,Betty-Jo Hatfield,courtcriminal@canyoncounty.id.gov,(208) 454-7575
+14,Canyon County,Treatment Court (TxC),Court Clerk,,,
+14,Canyon County,Juvenile Rule 10,Court Clerk,Jess Urresti,courtcriminal@canyoncounty.id.gov,(208) 454-6894
+14,Canyon County,Juvenile Rule 10,Court Clerk,Betty-Jo Hatfield,courtcriminal@canyoncounty.id.gov,(208) 454-6889
+14,Canyon County,Juvenile Rule 10,Juvenile Probation,,juvmail@canyoncounty.id.gov,
+14,Canyon County,Juvenile Rule 10,Juvenile Public Defender,,SPDCanyonEserve@spd.idaho.gov,
+14,Canyon County,Juvenile Rule 10,Juvenile Prosecutor,,PAJuvyMail@canyoncounty.id.gov,
+14,Canyon County,Juvenile Rule 10,Juvenile Prosecutor,,CriminalEFile@canyoncounty.id.gov,
+14,Canyon County,Juvenile Rule 10,IDHW Region,,fci@dhw.idaho.gov,
+15,Caribou County,COV,Court Clerk,Elizabeth Lau,elau@caribou.idcourts.gov,
+15,Caribou County,COV,Court Clerk,Cindy Bunderson,cbunderson2@caribou.idcourts.gov,
+15,Caribou County,COV,Court Clerk,Wendy Rasmussen,wrasmussen@caribou.idcourts.gov,
+15,Caribou County,5B,,Wendy Rasmussen,wrasmussen@caribou.idcourts.gov,(208) 547-4342
+15,Caribou County,Shielded Records,,Elizabeth Lau,elau@caribou.idcourts.gov,(208) 547-4342
+15,Caribou County,Shielded Records,,Cindy Bunderson,cbunderson2@caribou.idcourts.gov,(208) 547-4342
+15,Caribou County,Shielded Records,,Wendy Rasmussen,wrasmussen@caribou.idcourts.gov,(208) 547-4342
+15,Caribou County,Treatment Court (TxC),South County Coordinator,Kathy Stibal,Kstibal@bearlake.idcourt.gov,
+15,Caribou County,Juvenile Rule 10,Court Clerk,Wendy Rasmussen,wrasmussen@caribou.idcourts.gov,(208) 547-4342
+15,Caribou County,Juvenile Rule 10,Juvenile Probation,,sdowns@co.caribou.id.us,
+15,Caribou County,Juvenile Rule 10,Juvenile Public Defender,,dmarlerlaw@gmail.com,
+15,Caribou County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@co.caribou.id.us,
+15,Caribou County,Juvenile Rule 10,IDHW Region,,,
+16,Cassia County,COV,Court Clerk,Noemi Alanis,court@cassia.idcourts.gov,
+16,Cassia County,COV,Court Clerk,Robin Carpenter,court@cassia.idcourts.gov,
+16,Cassia County,5B,,Robin Carpenter,court@cassia.idcourts.gov,(208) 878-7351
+16,Cassia County,Shielded Records,,Noemi Alanis,court@cassia.idcourts.gov,(208) 878-7351
+16,Cassia County,Shielded Records,,Robin Carpenter,court@cassia.idcourts.gov,(208) 878-7351
+16,Cassia County,Treatment Court (TxC),Drug Court Clerk,Theresa Forthun ,tforthun@Cassia.idcourts.gov,
+16,Cassia County,Treatment Court (TxC),DUI Court Clerk,Daphne Cook,dcook@cassia.idcourts.gov,
+16,Cassia County,Juvenile Rule 10,Court Clerk,Lynette Bell,court@cassia.idcourts.gov,(208) 878-7351
+16,Cassia County,Juvenile Rule 10,Court Clerk,Robin Carpenter,court@cassia.idcourts.gov,(208) 878-7351
+16,Cassia County,Juvenile Rule 10,Juvenile Probation,,jvprobation@cassia.idcourts.gov,
+16,Cassia County,Juvenile Rule 10,Juvenile Public Defender,,spdcassiaeserve@spd.idaho.gov,
+16,Cassia County,Juvenile Rule 10,Juvenile Prosecutor,,efile.ccpa@cassia.idcourts.gov,
+16,Cassia County,Juvenile Rule 10,IDHW Region,,reg5cmh@dhw.idaho.gov,
+17,Clark County,COV,Court Clerk,Katie Wilson,kwilson@clark.idcourts.gov,
+17,Clark County,COV,Court Clerk,Ashley Leonardson,aleonardson@clark.idcourts.gov,
+17,Clark County,5B,Court Clerk,Katie Wilson,kwilson@clark.idcourts.gov,(208) 374-5402
+17,Clark County,5B,Court Clerk,Ashley Leonardson,aleonardson@clark.idcourts.gov,(208) 374-5402
+17,Clark County,Shielded Records,Court Clerk,Katie Wilson,kwilson@clark.idcourts.gov,(208) 374-5402
+17,Clark County,Shielded Records,Court Clerk,Ashley Leonardson,aleonardson@clark.idcourts.gov,(208) 374-5402
+17,Clark County,Treatment Court (TxC),,,,
+17,Clark County,Juvenile Rule 10,Court Clerk,Katie Wilson,kwilson@clark@idcourts.gov,(208) 374-5402
+17,Clark County,Juvenile Rule 10,Court Clerk,Ashley Leonardson,aleaonardson@clark.idcourts.gov,(208) 374-5402
+17,Clark County,Juvenile Rule 10,Juvenile Probation,,kdummer@co.fremont.id.us,
+17,Clark County,Juvenile Rule 10,Juvenile Probation,,dburrell@co.fremont.id.us,
+17,Clark County,Juvenile Rule 10,Juvenile Probation,,5c@co.fremonth.id.us,
+17,Clark County,Juvenile Rule 10,Juvenile Public Defender,,eriksonlaw@gmail.com,
+17,Clark County,Juvenile Rule 10,Juvenile Prosecutor,,jbirch@co.clark.id.us,
+17,Clark County,Juvenile Rule 10,IDHW Region,,Kayla.sharp@dhw.idaho.gov,
+17,Clark County,Juvenile Rule 10,IDHW Region,,R7Legals@dhw.idaho.gov,
+18,Clearwater County,COV,Court Clerk,Olivia Mitten,omitten@clearwater.idcourts.gov,
+18,Clearwater County,COV,Court Clerk,Amanda Riccomini,ariccomini@clearwater.idcourts.gov,
+18,Clearwater County,COV,Court Clerk,Sheri Busta,slbusta@clearwater.idcourts.gov,
+18,Clearwater County,5B,Court Clerk,Amanda Riccomini,ariccomini@clearwater.idcourts.gov,(208) 476-8936
+18,Clearwater County,5B,Court Clerk,Gwyn Zetah,gzetah@clearwater.idcourts.gov,(208) 476-8918
+18,Clearwater County,Shielded Records,Court Clerk,Olivia Mitten,omitten@clearwater.idcourts.gov,(208) 476-8936
+18,Clearwater County,Shielded Records,Court Clerk,Amanda Riccomini,ariccomini@clearwater.idcourts.gov,(208) 476-8936
+18,Clearwater County,Shielded Records,Court Clerk,Sheri Busta,slbusta@clearwater.idcourts.gov,(208) 476-8936
+18,Clearwater County,Shielded Records,Court Clerk,Amanda Riccomini,ariccomini@clearwater.idcourts.gov,(208) 476-8918
+18,Clearwater County,Shielded Records,Court Clerk,Gwyn Zetah,gzetah@clearwater.idcourts.gov,(208) 476-8918
+18,Clearwater County,Treatment Court (TxC),Drug/Mental Court Clerk,Sheri Busta,sbusta@clearwater.idcourts.gov,208-476-5596
+18,Clearwater County,Treatment Court (TxC),Drug/Mental Court Clerk,Gwyn Zeta,gzeta@clearwater.idcourts.gov,
+18,Clearwater County,Juvenile Rule 10,Court Clerk,Amanda Riccomini,ariccomini@clearwater.idcourts.gov,(208) 476-8936
+18,Clearwater County,Juvenile Rule 10,Juvenile Probation,Alana Curtis,acurtis@clearwater.idcourts.gov,
+18,Clearwater County,Juvenile Rule 10,Juvenile Public Defender,,,
+18,Clearwater County,Juvenile Rule 10,Juvenile Prosecutor,Lori Gilmore,lgilmore@clearwater.idcourts.gov,(208) 476-5611
+18,Clearwater County,Juvenile Rule 10,IDHW Region,,,
+19,Custer County,COV,Court Clerk,Laila Plummer,lplummer@custer.idcourts.gov,
+19,Custer County,COV,Court Clerk,Lyndee Kauffman,lkauffman@custer.idcourts.gov,
+19,Custer County,5B,Court Clerk,Laila Plummer,lplummer@custer.idcourts.gov,(208) 879-2907
+19,Custer County,5B,Court Clerk,Lyndee Kauffman,lkauffman@custer.idcourts.gov,(208) 879-2829
+19,Custer County,Shielded Records,Court Clerk,Laila Plummer,lplummer@custer.idcourts.gov,(208) 879-2907
+19,Custer County,Shielded Records,Court Clerk,Lyndee Kauffman,lkauffman@custer.idcourts.gov,(208) 879-2829
+19,Custer County,Treatment Court (TxC),NO TREATMENT COURT,,,
+19,Custer County,Juvenile Rule 10,Court Clerk,Laila Plummer,lplummer@custer.idcourts.gov,(208) 879-2907
+19,Custer County,Juvenile Rule 10,Court Clerk,Lyndee Kauffman,lkauffman@custer.idcourts.gov,(208) 879-2829
+19,Custer County,Juvenile Rule 10,Juvenile Probation,,astraub@co.custer.id.us,
+19,Custer County,Juvenile Rule 10,Juvenile Public Defender,,murdochlawoffice@gmail.com,
+19,Custer County,Juvenile Rule 10,Juvenile Prosecutor,,custerpa@gmail.com,
+19,Custer County,Juvenile Rule 10,IDHW Region,,r7legals@dhw.idaho.gov,
+20,Elmore County,COV,Court Clerk,Amanda Stone,astone@elmore.idcourts.gov,
+20,Elmore County,COV,Court Clerk,Andrea Rodrigues,arodrigues@elmore.idcourts.gov,
+20,Elmore County,5B,Court Clerk,Amanda Stanton,astanton@elmore.idcourts.gov,(208) 587-2133
+20,Elmore County,5B,Court Clerk,Alivia Isais,aisais@elmore.idcourts.gov,(208) 587-2133
+20,Elmore County,Shielded Records,Court Clerk,Amanda Stanton,astanton@elmore.idcourts.gov,(208) 587-2133
+20,Elmore County,Shielded Records,Court Clerk,Deena Trouten,dtrouten@elmore.idcourts.gov,(208) 587-2133
+20,Elmore County,Treatment Court (TxC),,,,
+20,Elmore County,Juvenile Rule 10,Court Clerk,Amanda Stone,astone@elmore.idcourts.gov,(208) 587-5132
+20,Elmore County,Juvenile Rule 10,Court Clerk,Andrea Rodrigues,arodrigues@elmore.idcourts.gov,(208) 587-5132
+20,Elmore County,Juvenile Rule 10,Juvenile Probation,,juveniledocs@elmorecounty.org,
+20,Elmore County,Juvenile Rule 10,Juvenile Public Defender,,SPDElmoreEServe@spd.idaho.gov,
+20,Elmore County,Juvenile Rule 10,Juvenile Prosecutor,,efile@elmorecounty.org,
+20,Elmore County,Juvenile Rule 10,IDHW Region,,,
+21,Franklin County,COV,Court Clerk,Linda Hampton,lhampton@franklin.idcourts.gov,
+21,Franklin County,COV,Court Clerk,Maria Delgado,mdelgado@franklin.idcourts.gov,
+21,Franklin County,5B,Court Clerk,Linda Hampton,lhampton@franklin.idcourts.gov,(208) 852-0877
+21,Franklin County,5B,Court Clerk,Maria Delgado,mdelgado@franklin.idcourts.gov,(208) 852-0877
+21,Franklin County,Shielded Records,Court Clerk,Linda Hampton,lhampton@franklin.idcourts.gov,(208) 852-0877
+21,Franklin County,Shielded Records,Court Clerk,Maria Delgado,mdelgado@franklin.idcourts.gov,(208) 852-0877
+21,Franklin County,Treatment Court (TxC),South County Coordinator,Kathy Stibal,Kstibal@bearlake.idcourt.gov,
+21,Franklin County,Juvenile Rule 10,Court Clerk,Linda Hampton,lhampton@franklin.idcourts.gov,(208) 852-0877
+21,Franklin County,Juvenile Rule 10,Court Clerk,Maria Delgado,mdelgado@franklin.idcourts.gov,(208) 852-0877
+21,Franklin County,Juvenile Rule 10,Juvenile Probation,,probation@franklincountyidaho.org,
+21,Franklin County,Juvenile Rule 10,Juvenile Public Defender,,dmarlerlaw@gmail.com,
+21,Franklin County,Juvenile Rule 10,Juvenile Prosecutor,,pa@fcidaho.us,
+21,Franklin County,Juvenile Rule 10,IDHW Region,,,
+22,Fremont County,COV,Court Clerk,Laura Singleton,lsingleton@fremont.idcourts.gov,
+22,Fremont County,COV,Court Clerk,Amy Stoddard,astoddard@fremont.idcourts.gov,
+22,Fremont County,5B,Court Clerk,Laura Singleton,lsingleton@fremont.idcourts.gov,(208) 624-7401
+22,Fremont County,5B,Court Clerk,Kathryn Turner,kturner@fremont.idcourts.gov,(208) 624-7401
+22,Fremont County,Shielded Records,Court Clerk,Laura Singleton,lsingleton@fremont.idcourts.gov,(208) 624-7401
+22,Fremont County,Shielded Records,Court Clerk,Kathryn Turner,kturner@fremont.idcourts.gov,(208) 624-7401
+22,Fremont County,Treatment Court (TxC),Court Clerk,Laura Singleton,lsingleton@fremont.idcourts.gov,(208) 624-7401
+22,Fremont County,Juvenile Rule 10,Court Clerk,Cheyanne Schultz,cschultz@fremont.idcourts.gov,(208) 624-7401
+22,Fremont County,Juvenile Rule 10,Juvenile Probation,,kdummer@co.fremont.id.us,
+22,Fremont County,Juvenile Rule 10,Juvenile Public Defender,,garnerlawoffice@gmail.com,
+22,Fremont County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@co.fremont.id.us,
+22,Fremont County,Juvenile Rule 10,IDHW Region,,,
+23,Gem County,COV,Court Clerk,Laura Dodson,LDodson@gem.idcourts.gov,(208) 477-2022
+23,Gem County,5B,Court Clerk,Kristy Jenkins,kjenkins@gem.idcourts.gov,(208) 477-2054
+23,Gem County,5B,Court Clerk,Kristy Jenkins,magistcourt@co.gem.id.us,(208) 477-2054
+23,Gem County,Shielded Records,Court Clerk,Laura Dodson,LDodson@gem.idcourts.gov,(208) 477-2022
+23,Gem County,Shielded Records,Court Clerk,Kristy Jenkins,kjenkins@gem.idcourts.gov,(208) 477-2054
+23,Gem County,Shielded Records,Court Clerk,Kristy Jenkins,magistcourt@co.gem.id.us,(208) 477-2054
+23,Gem County,Treatment Court (TxC),Court Clerk,Rebecca Flowers,rflowers@gem.idcourts.gov,(208) 365-5621
+23,Gem County,Juvenile Rule 10,Court Clerk,Laura Dodson,LDodson@gem.idcourts.gov,(208) 477-2022
+23,Gem County,Juvenile Rule 10,Juvenile Probation,,juvenileprobaton@co.gem.id.us,
+23,Gem County,Juvenile Rule 10,Juvenile Public Defender,,service@brianpnevillelaw.com,
+23,Gem County,Juvenile Rule 10,Juvenile Prosecutor,,efile@co.gem.id.us,
+23,Gem County,Juvenile Rule 10,IDHW Region,,,
+24,Gooding County,COV,Court Clerk,Maria Villavisencio,mvillavisencio@goodingcountyid.gov,
+24,Gooding County,COV,Court Clerk,Cindy Archer,carcher@goodingcountyid.gov,
+24,Gooding County,5B,Court Clerk,Rosa Cota,rcota@goodingcountyid.gov,(208) 934-4261
+24,Gooding County,5B,Court Clerk,Angie Cooke,acooke@goodingcountyid.gov,(208) 934-4861
+24,Gooding County,Shielded Records,Court Clerk,Maria Villavisencio,mvillavisencio@goodingcountyid.gov,(208) 934-4261
+24,Gooding County,Shielded Records,Court Clerk,Cindy Archer,carcher@goodingcountyid.gov,(208) 934-4861
+24,Gooding County,Shielded Records,Court Clerk,Rosa Cota,rcota@goodingcountyid.gov,(208) 934-4261
+24,Gooding County,Shielded Records,Court Clerk,Angie Cooke,acooke@goodingcountyid.gov,(208) 934-4861
+24,Gooding County,Treatment Court (TxC),NO TREATMENT COURT,,,
+24,Gooding County,Juvenile Rule 10,Court Clerk,Maria Villavisencio,mvillavisencio@goodingcountyid.gov,(208) 934-4261
+24,Gooding County,Juvenile Rule 10,Court Clerk,Cindy Archer,carcher@goodingcountyid.gov,(208) 934-4261
+24,Gooding County,Juvenile Rule 10,Juvenile Probation,,cjohnson@goodingcountyid.gov,
+24,Gooding County,Juvenile Rule 10,Juvenile Public Defender,,efile@jamesmvlaw.com,
+24,Gooding County,Juvenile Rule 10,Juvenile Prosecutor,,inbox_pros@goodingcountyid.gov,
+24,Gooding County,Juvenile Rule 10,IDHW Region,,r5legals@dhw.idaho.gov,
+25,Idaho County,COV,Court Clerk,Nikki Sickels,nsickels@idaho.idcourts.gov,
+25,Idaho County,COV,Court Clerk,Sandra Pierce,spierce@idaho.idcourts.gov,
+25,Idaho County,5B,,Nikki Sickels,nsickels@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,5B,,District Court,idahocountycourt@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,Shielded Records,,Nikki Sickels,nsickels@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,Shielded Records,,Sandra Pierce,spierce@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,Shielded Records,,District Court,idahocountycourt@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,Treatment Court (TxC),NO TREATMENT COURT,,,
+25,Idaho County,Juvenile Rule 10,Court Clerk,Nikki Sickels,nsickels@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,Juvenile Rule 10,Court Clerk,Krysta Jensen,kdjensen@idaho.idcourts.gov,(208) 983-2776
+25,Idaho County,Juvenile Rule 10,Juvenile Probation,Nadine McDonald,nmcdonald@idaho.idcourts.gov,
+25,Idaho County,Juvenile Rule 10,Juvenile Public Defender,,spdidahoeserve@spd.idaho.gov,
+25,Idaho County,Juvenile Rule 10,Juvenile Prosecutor,Brennan Wright ,bwright@idahocounty.org,
+25,Idaho County,Juvenile Rule 10,IDHW Region,,,
+26,Jefferson County,COV,Court Clerk,Hesper Sickinger,Civil@jefferson.idcourts.gov,
+26,Jefferson County,COV,Court Clerk,Britney Howe,Civil@jefferson.idcourts.gov,
+26,Jefferson County,COV,Court Clerk,Denise Criddle,District@jefferson.idcourts.gov,
+26,Jefferson County,COV,Court Clerk,Christy Lords,District@jefferson.idcourts.gov,
+26,Jefferson County,5B,Court Clerk,Kira Black,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,5B,Court Clerk,Angie Brown,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,5B,Court Clerk,Jill McElligott,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,5B,Court Clerk,Heidi Hansen,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,5B,Court Clerk,Nikki Sharp,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Hesper Sickinger,Civil@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Britney Howe,Civil@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Denise Criddle,District@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Christy Lords,District@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Kira Black,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Angie Brown,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Jill McElligott,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Heidi Hansen,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Shielded Records,Court Clerk,Nikki Sharp,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Treatment Court (TxC),Court Clerk,Jill McElligott,jmcelligott@jefferson.idcourts.gov,
+26,Jefferson County,Juvenile Rule 10,Court Clerk,Nikki Sharp,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Juvenile Rule 10,Court Clerk,Heidi Hansen,criminal@jefferson.idcourts.gov,(208) 745-7736
+26,Jefferson County,Juvenile Rule 10,Juvenile Probation,,1jprobation@co.jefferson.id.us,
+26,Jefferson County,Juvenile Rule 10,Juvenile Public Defender,,1jpubdef@co.jefferson.id.us,
+26,Jefferson County,Juvenile Rule 10,Juvenile Prosecutor,,1jprosatty@co.jefferson.id.us,
+26,Jefferson County,Juvenile Rule 10,IDHW Region,,dhwreg7comp@dhw.idaho.gov,
+27,Jerome County,COV,Court Clerk,Sandra Peterson,speterson@jerome.idcourts.gov,
+27,Jerome County,COV,Court Clerk,Angie Bridge,abridge@jerome.idcourts.gov,
+27,Jerome County,5B,Court Clerk,Biri Gonzalez,bigonzalez@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,5B,Court Clerk,Paola Acuna,pacuna@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Shielded Records,Court Clerk,Sandra Peterson,speterson@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Shielded Records,Court Clerk,Angie Bridge,abridge@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Shielded Records,Court Clerk,Biri Gonzalez,bigonzalez@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Shielded Records,Court Clerk,Paola Acuna,pacuna@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Treatment Court (TxC),Court Clerk,Traci Brandebourg,tbrandebourg@jerome.idcourts.gov,208-644-2600
+27,Jerome County,Juvenile Rule 10,Court Clerk,Biri Gonzalez,bigonzalez@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Juvenile Rule 10,Court Clerk,Traci Brandebourg,tbrandebourg@jerome.idcourts.gov,(208) 644-2600
+27,Jerome County,Juvenile Rule 10,Juvenile Probation,Mario Umana,mumana@co.jerome.id.us,
+27,Jerome County,Juvenile Rule 10,Juvenile Probation,Camille Tracy,ctracy@co.jerome.id.us,
+27,Jerome County,Juvenile Rule 10,Juvenile Public Defender,,,
+27,Jerome County,Juvenile Rule 10,Juvenile Prosecutor,,pros@co.jerome.id.us,
+27,Jerome County,Juvenile Rule 10,IDHW Region,,R5Legals@dhw.idaho.gov,
+28,Kootenai County,COV,Court Clerk,Cindy O’Reilly,coreilly@kootenai.idcourts.gov,
+28,Kootenai County,COV,Court Clerk,Bobee Deglman,bdeglman@kootenai.idcourts.gov,
+28,Kootenai County,COV,Court Clerk,Alyssa Maryott,amaryott@kootenai.idcourts.gov,
+28,Kootenai County,COV,Court Clerk,Aimee Fearey,afearey@kootenai.idcourts.gov,
+28,Kootenai County,5B,Court Clerk,Katie Woosley,kwoosley@kootenai.idcourts.gov,(208) 446-1196
+28,Kootenai County,5B,Court Clerk,Kat Hayden,khayden@kootenai.idcourts.gov,(208) 446-1198
+28,Kootenai County,Shielded Records,Court Clerk,Cindy O’Reilly,coreilly@kootenai.idcourts.gov,(208) 446-1196
+28,Kootenai County,Shielded Records,Court Clerk,Bobee Deglman,bdeglman@kootenai.idcourts.gov,(208) 446-1198
+28,Kootenai County,Shielded Records,Court Clerk,Alyssa Maryott,amaryott@kootenai.idcourts.gov,(208) 446-1196
+28,Kootenai County,Shielded Records,Court Clerk,Aimee Fearey,afearey@kootenai.idcourts.gov,(208) 446-1198
+28,Kootenai County,Shielded Records,Court Clerk,Katie Woosley,kwoosley@kootenai.idcourts.gov,(208) 446-1196
+28,Kootenai County,Shielded Records,Court Clerk,Kat Hayden,khayden@kootenai.idcourts.gov,(208) 446-1198
+28,Kootenai County,Treatment Court (TxC),,,,
+28,Kootenai County,Juvenile Rule 10,Court Clerk,Aimee Fearey,afearey@kootenai.idcourts.gov,(208) 446-1235
+28,Kootenai County,Juvenile Rule 10,Juvenile Probation,,JProAdminOdyssey@kcgov.us,
+28,Kootenai County,Juvenile Rule 10,Juvenile Public Defender,,SPDKootenaiEServe@spd.idaho.gov,
+28,Kootenai County,Juvenile Rule 10,Juvenile Prosecutor,,jvkcpaicourts@kcgov.us,
+28,Kootenai County,Juvenile Rule 10,IDHW Region,,R1CFSCDALegals@dhw.idaho.gov,
+28,Kootenai County,Juvenile Rule 10,IDHW Region,,Reg1Odyssey@dhw.idaho.gov,
+28,Kootenai County,Juvenile Rule 10,Child Protection,,CPAEServe@spd.idaho.gov,
+29,Latah County,COV,Court Clerk,Tonya Dodge,tdodge@latah.idcourts.gov,
+29,Latah County,COV,Court Clerk,Larinda Valdon,lvaldon@latah.idcourts.gov,
+29,Latah County,5B,Court Clerk,Tonya Dodge,tdodge@latah.idcourts.gov,(208) 883-2255
+29,Latah County,5B,Court Clerk,Tamzen Reeves,treeves@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Shielded Records,Court Clerk,Tonya Dodge,tdodge@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Shielded Records,Court Clerk,Larinda Valdon,lvaldon@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Shielded Records,Court Clerk,Tamzen Reeves,treeves@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Treatment Court (TxC),Court Clerk,Beth Mottern,bmottern@latah.idcourts.gov,
+29,Latah County,Treatment Court (TxC),Court Clerk,Larinda Valdon,lvaldon@latah.idcourts.gov,
+29,Latah County,Juvenile Rule 10,Court Clerk,Tonya Dodge,tdodge@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Juvenile Rule 10,Court Clerk,Larinda Valdon,lvaldon@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Juvenile Rule 10,Court Clerk,Tamzen Reeves,treeves@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Juvenile Rule 10,Court Clerk,Kerri Rowley,krowley@latah.idcourts.gov,(208) 883-2255
+29,Latah County,Juvenile Rule 10,Juvenile Probation,,ysservice@latahcountyid.gov,
+29,Latah County,Juvenile Rule 10,Juvenile Public Defender,,Latah clerks will send as appropriate,
+29,Latah County,Juvenile Rule 10,Juvenile Prosecutor,,paservice@latahcountyid.gov,
+29,Latah County,Juvenile Rule 10,IDHW Region,,,
+30,Lemhi County,COV,Court Clerk,Jana Eagle,jeagle@lemhi.idcourts.gov,
+30,Lemhi County,5B,Court Clerk,Jana Eagle,jeagle@lemhi.idcourts.gov,(208) 742-1673
+30,Lemhi County,Shielded Records,Court Clerk,Jana Eagle,jeagle@lemhi.idcourts.gov,(208) 742-1673
+30,Lemhi County,Treatment Court (TxC),Court Clerk,Jana Eagle,jeagle@lemhi.idcourts.gov,(208) 742-1674
+30,Lemhi County,Juvenile Rule 10,Court Clerk,Jana Eagle,jeagle@lemhi.idcourts.gov,(208) 742-1673
+30,Lemhi County,Juvenile Rule 10,Juvenile Probation,,tfitte@lemhicountyidaho.org,
+30,Lemhi County,Juvenile Rule 10,Juvenile Public Defender,,fsnook@custertel.net,
+30,Lemhi County,Juvenile Rule 10,Juvenile Prosecutor,,efile.pbw@custertel.net,
+30,Lemhi County,Juvenile Rule 10,IDHW Region,,DHWReg7Comp@dhw.idaho.gov,
+31,Lewis County,COV,Court Clerk,Juanita Kirkland,jkirkland@lewis.idcourts.gov,
+31,Lewis County,5B,,Juanita Kirkland,jkirkland@lewis.idcourts.gov,(208) 937-2251
+31,Lewis County,Shielded Records,,Juanita Kirkland,jkirkland@lewis.idcourts.gov,(208) 937-2251
+31,Lewis County,Treatment Court (TxC),,,,
+31,Lewis County,Juvenile Rule 10,Court Clerk,Juanita Kirkland,jkirkland@lewis.idcourts.gov,(208) 937-2251
+31,Lewis County,Juvenile Rule 10,Juvenile Probation,,acurtis@clearwater.idcourts.gov,
+31,Lewis County,Juvenile Rule 10,Juvenile Public Defender,,jbcdocs@outlook.com,
+31,Lewis County,Juvenile Rule 10,Juvenile Prosecutor,,zpall@lewis.idcourts.gov,
+31,Lewis County,Juvenile Rule 10,IDHW Region,,reg2BHAdmin@dhw.idaho.gov,
+32,Lincoln County,COV,Court Clerk,Keo Kelley,kkelley@lincoln.idcourts.gov,
+32,Lincoln County,5B,,Keo Kelley,kkelley@lincoln.idcourts.gov,(208) 886-2173
+32,Lincoln County,Shielded Records,,Keo Kelley,kkelley@lincoln.idcourts.gov,(208) 886-2173
+32,Lincoln County,Treatment Court (TxC),,,,
+32,Lincoln County,Juvenile Rule 10,Court Clerk,Keo Kelley,kkelley@lincoln.idcourts.gov,(208) 886-2173
+32,Lincoln County,Juvenile Rule 10,Juvenile Probation,,alezamiz@lincolncountyid.gov,
+32,Lincoln County,Juvenile Rule 10,Juvenile Public Defender,,pbrown@brownlawidaho.com,
+32,Lincoln County,Juvenile Rule 10,Juvenile Prosecutor,,efile@lincolncounty.id.gov,
+32,Lincoln County,Juvenile Rule 10,IDHW Region,,,
+33,Madison County,COV,Court Clerk,Kris Rainey,krainey@madison.idcourts.gov,
+33,Madison County,COV,Court Clerk,Angeline Christiansen,achristiansen@madison.idcourts.gov,
+33,Madison County,5B,Court Clerk,Kris Rainey,krainey@madison.idcourts.gov,(208) 359-6252
+33,Madison County,5B,Court Clerk,Lori Lewis,llewis@madison.idcourts.gov,(208) 359-6252
+33,Madison County,5B,Court Clerk,Jamie Stoddard,jstoddard@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Shielded Records,Court Clerk,Kris Rainey,krainey@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Shielded Records,Court Clerk,Angeline Christiansen,achristiansen@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Shielded Records,Court Clerk,Lori Lewis,llewis@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Shielded Records,Court Clerk,Jamie Stoddard,jstoddard@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Treatment Court (TxC),,,,
+33,Madison County,Juvenile Rule 10,Court Clerk,Lori Lewis,llewis@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Juvenile Rule 10,Court Clerk,Jamie Stoddard,jstoddard@madison.idcourts.gov,(208) 359-6252
+33,Madison County,Juvenile Rule 10,Juvenile Probation,Kirk Mace,kmace@co.madison.id.us,
+33,Madison County,Juvenile Rule 10,Juvenile Public Defender,,,
+33,Madison County,Juvenile Rule 10,Juvenile Prosecutor,,mcpo@co.madison.id.us,
+33,Madison County,Juvenile Rule 10,IDHW Region,,,
+34,Minidoka County,COV,Court Clerk,Bea Villicana,bvillicana@minidoka.idcourts.gov,
+34,Minidoka County,COV,Court Clerk,Jessica Ramirez,jramirez@minidoka.idcourts.gov,
+34,Minidoka County,COV,Court Clerk,Jacki Carpenter,jcarpenter@minidoka.idcourts.gov,
+34,Minidoka County,5B,Court Clerk,Bea Villicana,bvillicana@minidoka.idcourts.gov,(208) 436-7186
+34,Minidoka County,5B,Court Clerk,Jessica Ramirez,jramirez@minidoka.idcourts.gov,(208) 436-9041
+34,Minidoka County,Shielded Records,Court Clerk,Bea Villicana,bvillicana@minidoka.idcourts.gov,(208) 436-7186
+34,Minidoka County,Shielded Records,Court Clerk,Jessica Ramirez,jramirez@minidoka.idcourts.gov,(208) 436-9041
+34,Minidoka County,Shielded Records,Court Clerk,Jacki Carpenter,jcarpenter@minidoka.idcourts.gov,(208) 436-7186
+34,Minidoka County,Treatment Court (TxC),Domestic Violence Court Clerk,Tiffany Vaughan ,tvaughan@minidoka.idcourts.gov,
+34,Minidoka County,Treatment Court (TxC),Domestic Violence Court Clerk,Jessica Ramirez,jramirez@minidoka.idcourts.gov,
+34,Minidoka County,Juvenile Rule 10,Court Clerk,Bea Villicana,bvillicana@minidoka.idcourts.gov,(208) 436-7186
+34,Minidoka County,Juvenile Rule 10,Court Clerk,Jessica Ramirez,jramirez@minidoka.idcourts.gov,(208) 436-9041
+34,Minidoka County,Juvenile Rule 10,Court Clerk,Heather Murphy,hmurphy@minidoka.idcourts.gov,(208) 436-7186
+34,Minidoka County,Juvenile Rule 10,Court Clerk,IIse Juarez,Ijuarez@minidoka.idcourts.gov,(208) 436-7186
+34,Minidoka County,Juvenile Rule 10,Juvenile Probation,Dixie Tate-Dennis,dtate@minidokacounty.id.gov,(208) 436-7156
+34,Minidoka County,Juvenile Rule 10,Juvenile Public Defender,,mcpdefile@cassia.gov,
+34,Minidoka County,Juvenile Rule 10,Juvenile Prosecutor,,mcprosatty@minidokacounty.id.gov,
+34,Minidoka County,Juvenile Rule 10,IDHW Region,,region5legals@idhw.idaho.gov,
+35,Nez Perce County,COV,Court Clerk,Merilynn Scharnhorst,merilynns@nezperce.idcourts.gov,
+35,Nez Perce County,COV,Court Clerk,Donna Evans,donnaevans@nezperce.idcourts.gov,
+35,Nez Perce County,5B,Court Clerk,Leona Blaker,leonablaker@nezperce.idcourts.gov,(208) 750-2008
+35,Nez Perce County,5B,Court Clerk,Megan Hart,mhart@nezperce.idcourts.gov,(208) 799-3071
+35,Nez Perce County,Shielded Records,Court Clerk,Merilynn Scharnhorst,merilynns@nezperce.idcourts.gov,(208) 750-2008
+35,Nez Perce County,Shielded Records,Court Clerk,Donna Evans,donnaevans@nezperce.idcourts.gov,(208) 799-3071
+35,Nez Perce County,Shielded Records,Court Clerk,Leona Blaker,leonablaker@nezperce.idcourts.gov,(208) 750-2008
+35,Nez Perce County,Shielded Records,Court Clerk,Megan Hart,mhart@nezperce.idcourts.gov,(208) 799-3071
+35,Nez Perce County,Treatment Court (TxC),Court Clerk,Donna Evans,DEvans@nezperce.idcourts.gov,208-799-3050
+35,Nez Perce County,Treatment Court (TxC),Court Clerk,Brittany Davenport,bdavenport@nezperce.idcourts.gov,
+35,Nez Perce County,Treatment Court (TxC),Court Clerk,Merilynn Scharnhorst,mscharnhorst@idcourts.gov,
+35,Nez Perce County,Juvenile Rule 10,Court Clerk,Erica Nelson,erican@nezperce.idcourts.gov,(208) 799-3068
+35,Nez Perce County,Juvenile Rule 10,Court Clerk,Staci BeLieu,stacib@nezperce.idcourts.gov,(208) 750-2010
+35,Nez Perce County,Juvenile Rule 10,Juvenile Probation,,jsodyssey@nezperce.idcourts.gov,
+35,Nez Perce County,Juvenile Rule 10,Juvenile Public Defender,,jmcfarlandlaw@gmail.com,
+35,Nez Perce County,Juvenile Rule 10,Juvenile Public Defender,,service@fuhslawfirm.com,
+35,Nez Perce County,Juvenile Rule 10,Juvenile Prosecutor,,erinw@nezperce.idcourts.gov,
+35,Nez Perce County,Juvenile Rule 10,Juvenile Prosecutor,,erinl@nezperce.idcourts.gov,
+35,Nez Perce County,Juvenile Rule 10,IDHW Region,,briana.allen@dhw.idaho.gov,
+36,Oneida County,COV,Court Clerk,Diane Skidmore,dskidmore@oneia.idcourts.gov,
+36,Oneida County,5B,Court Clerk,Lacie Montgomery,lmontgomery@oneida.idcourts.gov,(208) 766-4116
+36,Oneida County,5B,Court Clerk,Dale Davis,ddavis@oneida.idcourts.gov,(208) 766-4116
+36,Oneida County,Shielded Records,Court Clerk,Lacie Montgomery,lmontgomery@oneida.idcourts.gov,(208) 766-4116
+36,Oneida County,Shielded Records,Court Clerk,Dale Davis,ddavis@oneida.idcourts.gov,(208) 766-4116
+36,Oneida County,Treatment Court (TxC),"Wood, Juvenile & Drug Court Clerk",Katie Avichouser,kavichouser@idcourts.gov,208-589-2011
+36,Oneida County,Juvenile Rule 10,Court Clerk,Lacie Montgomery,lmontgomery@oneida.idcourts.gov,(208) 766-4116
+36,Oneida County,Juvenile Rule 10,Juvenile Probation,,gjimenez@oneidaid.us,
+36,Oneida County,Juvenile Rule 10,Juvenile Public Defender,,mjm.morrisseylaw@gmail.com,
+36,Oneida County,Juvenile Rule 10,Juvenile Prosecutor,,erawlings@fullerlawonline.com,
+36,Oneida County,Juvenile Rule 10,IDHW Region,,reg6DE@dhw.idaho.gov,
+37,Owyhee County,COV,Court Clerk,Britt Gonzalez,BGonzalez@owyhee.idcourts.net,
+37,Owyhee County,COV,Court Clerk,Lena Johnson,LJohnson@owyhee.idcourts.net,
+37,Owyhee County,5B,Court Clerk,Jamie Eubanks,JEubanks@owyhee.idcourts.net,(208) 495-2806
+37,Owyhee County,Shielded Records,Court Clerk,Britt Gonzalez,BGonzalez@owyhee.idcourts.net,(208) 495-2806
+37,Owyhee County,Shielded Records,Court Clerk,Lena Johnson,LJohnson@owyhee.idcourts.net,(208) 495-2806
+37,Owyhee County,Shielded Records,Court Clerk,Jamie Eubanks,JEubanks@owyhee.idcourts.net,(208) 495-2806
+37,Owyhee County,Treatment Court (TxC),,,,
+37,Owyhee County,Juvenile Rule 10,Court Clerk,Catie Canaday,CCanaday@owyhee.idcourts.net,(208) 495-2806
+37,Owyhee County,Juvenile Rule 10,Juvenile Probation,,kmiller@co.owyhee.id.us,
+37,Owyhee County,Juvenile Rule 10,Juvenile Public Defender,,,
+37,Owyhee County,Juvenile Rule 10,Juvenile Prosecutor,,ocpa@co.owyhee.id.us,
+37,Owyhee County,Juvenile Rule 10,IDHW Region,,,
+38,Payette County,COV,Court Clerk,Lisa Belisle,lbelisle@payette.idcourts.gov,
+38,Payette County,COV,Court Clerk,Jennie Galloway,jgalloway@payette.idcourts.gov,
+38,Payette County,5B,Court Clerk,Lisa Belisle,lbelisle@payette.idcourts.gov,(208) 642-6010
+38,Payette County,5B,Court Clerk,Jennie Galloway,jgalloway@payette.idcourts.gov,(208) 642-6010
+38,Payette County,Shielded Records,Court Clerk,Lisa Belisle,lbelisle@payette.idcourts.gov,(208) 642-6010
+38,Payette County,Shielded Records,Court Clerk,Jennie Galloway,jgalloway@payette.idcourts.gov,(208) 642-6010
+38,Payette County,Treatment Court (TxC),Tri County Drug Court Clerk,Mirna Martin,mmartin@payette.idcourts.gov,
+38,Payette County,Treatment Court (TxC),Mental Health Court Clerk,Jared Marchand,jmarchand@idcourts.gov,208-236-7010
+38,Payette County,Juvenile Rule 10,Court Clerk,Lisa Belisle,lbelisle@payette.idcourts.gov,(208) 642-6010
+38,Payette County,Juvenile Rule 10,Court Clerk,Jennie Galloway,jgalloway@payette.idcourts.gov,(208) 642-6010
+38,Payette County,Juvenile Rule 10,Juvenile Probation,,probationall@payette.idcourts.gov,
+38,Payette County,Juvenile Rule 10,Juvenile Public Defender,,,
+38,Payette County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutingattorney@payette.idcourts.gov,
+38,Payette County,Juvenile Rule 10,IDHW Region,,,
+39,Power County,COV,Court Clerk,Emma Nye,enye@power.idcourts.gov,
+39,Power County,COV,Court Clerk,Maria Campbell,mcampbell@power.idcourts.gov,
+39,Power County,5B,,Emma Nye,enye@power.idcourts.gov,(208) 226-7618
+39,Power County,5B,,Maria Campbell,mcampbell@power.idcourts.gov,(208) 226-7618
+39,Power County,Shielded Records,,Emma Nye,enye@power.idcourts.gov,(208) 226-7618
+39,Power County,Shielded Records,,Maria Campbell,mcampbell@power.idcourts.gov,(208) 226-7618
+39,Power County,Treatment Court (TxC),,,,
+39,Power County,Juvenile Rule 10,Court Clerk,Emma Nye,enye@power.idcourts.gov,(208) 226-7618 Ext. 7
+39,Power County,Juvenile Rule 10,Court Clerk,Maria Campbell,mcampbell@power.idcourts.gov,(208) 226-7618 Ext. 7
+39,Power County,Juvenile Rule 10,Juvenile Probation,,bherrgesell@co.power.id.us,
+39,Power County,Juvenile Rule 10,Juvenile Public Defender,,mjm.morrisseylaw@gmail.com,
+39,Power County,Juvenile Rule 10,Juvenile Prosecutor,,efileprosecutor@co.power.id.us,
+39,Power County,Juvenile Rule 10,IDHW Region,,,
+40,Shoshone County,COV,Court Clerk,Rachelle Evans,revans@shoshone.idcourts.gov,
+40,Shoshone County,5B,,Rachelle Evans,revans@shoshone.idcourts.gov,(208) 752-1266
+40,Shoshone County,Shielded Records,,Rachelle Evans,revans@shoshone.idcourts.gov,(208) 752-1266
+40,Shoshone County,Treatment Court (TxC),NO TREATMENT COURT,,,
+40,Shoshone County,Juvenile Rule 10,Court Clerk,Rachelle Evans,revans@shoshone.idcourts.gov,(208) 752-1266
+40,Shoshone County,Juvenile Rule 10,Juvenile Probation,,probation@co.shoshone.id.us,
+40,Shoshone County,Juvenile Rule 10,Juvenile Public Defender,,chris@cdaschwartz.com,
+40,Shoshone County,Juvenile Rule 10,Juvenile Prosecutor,,prosecutor@co.shoshone.id.us,
+40,Shoshone County,Juvenile Rule 10,IDHW Region,,Reg1Odyssey@dhw.idaho.gov,
+41,Teton County,COV,Court Clerk,Susan Hill,courtdocs@teton.idcourts.gov,
+41,Teton County,5B,,Susan Hill,courtdocs@teton.idcourts.gov,(208) 354-2239
+41,Teton County,Shielded Records,,Susan Hill,courtdocs@teton.idcourts.gov,(208) 354-2239
+41,Teton County,Treatment Court (TxC),,,,
+41,Teton County,Juvenile Rule 10,Court Clerk,Susan Hill,courtdocs@teton.idcourts.gov,(208) 354-2239
+41,Teton County,Juvenile Rule 10,Juvenile Probation,,,
+41,Teton County,Juvenile Rule 10,Juvenile Public Defender,,,
+41,Teton County,Juvenile Rule 10,Juvenile Prosecutor,,,
+41,Teton County,Juvenile Rule 10,IDHW Region,,,
+42,Twin Falls County,COV,Court Clerk,Wendy Scott,wscott@twinfalls.idcourts.gov,
+42,Twin Falls County,COV,Court Clerk,Angela Hubbard,ahubbard@twinfalls.idcourts.gov,
+42,Twin Falls County,5B,,Criminal Department,tfcourts@twinfalls.idcourts.gov,(208) 736-4026
+42,Twin Falls County,Shielded Records,,Wendy Scott,wscott@twinfalls.idcourts.gov,(208) 736-4026
+42,Twin Falls County,Shielded Records,,Angela Hubbard,ahubbard@twinfalls.idcourts.gov,(208) 736-4026
+42,Twin Falls County,Shielded Records,,Criminal Department,tfcourts@twinfalls.idcourts.gov,(208) 736-4026
+42,Twin Falls County,Treatment Court (TxC),,,,
+42,Twin Falls County,Treatment Court (TxC),,,,
+42,Twin Falls County,Juvenile Rule 10,Court Clerk,Karen Adams,kadams@twinfalls.idcourts.gov,(208) 736-5323
+42,Twin Falls County,Juvenile Rule 10,Court Clerk,Cheyenne Plew,cplew@twinfalls.idcourts.gov,(208) 733-4967
+42,Twin Falls County,Juvenile Rule 10,Court Clerk,Brenda Banyai,bbanyai@twinfalls.idcourts.gov,(208) 735-4376
+42,Twin Falls County,Juvenile Rule 10,Juvenile Probation,,juvdocs@tfco.org,
+42,Twin Falls County,Juvenile Rule 10,Juvenile Public Defender,,spdtwinfallseserve@spd.idaho.gov,
+42,Twin Falls County,Juvenile Rule 10,Juvenile Prosecutor,,juv.inbox.pros@tfco.org,
+42,Twin Falls County,Juvenile Rule 10,IDHW Region,,r5legals@dhw.idaho.gov,
+43,Valley County,COV,Court Clerk,Clerk’s Office,valleycourt@co.valley.id.us,
+43,Valley County,5B,,Clerk's Office,valleycourt@co.valley.id.us,(208) 382-7178
+43,Valley County,Shielded Records,,Clerk’s Office,valleycourt@co.valley.id.us,(208) 382-7178
+43,Valley County,Treatment Court (TxC),NO TREATMENT COURT,,,
+43,Valley County,Juvenile Rule 10,Court Clerk,LeeAnne Zwinkel,lzwinkel@co.valley.id.us,(208) 382-7178
+43,Valley County,Juvenile Rule 10,Court Clerk,Amanda Wright,awright@co.valley.id.us,(208) 382-7178
+43,Valley County,Juvenile Rule 10,Juvenile Probation,DeeDee Phillips,dphillips@co.valley.id.us,
+43,Valley County,Juvenile Rule 10,Juvenile Public Defender,Erekson Law Office,ereksonlaw@frontier.com,
+43,Valley County,Juvenile Rule 10,Juvenile Prosecutor,Ashley Moore,valleypa@co.valley.id.us,
+43,Valley County,Juvenile Rule 10,IDHW Region,,reg4cmhlegaldocs@dhw.idaho.gov,
+44,Washington County,COV,Court Clerk,Jamie Young,jyoung@washington.idcourts.net,
+44,Washington County,COV,Court Clerk,Candice Schimmel,cschimmel@washington.idcourts.net,
+44,Washington County,5B,Court Clerk,Jamie Young,jyoung@washington.idcourts.net,(208) 414-2232
+44,Washington County,5B,Court Clerk,Cindy Erickson,cerickson@washington.idcourts.net,(208) 414-2232
+44,Washington County,Treatment Court (TxC),Mental Health Court Clerk,Candice Schimmel,cschimmel@washington.idcourts.net,208-414-2092
+44,Washington County,Treatment Court (TxC),Mental Health Court Clerk,Jamie Young,jyoung@washington.idcourts.net,208-414-2232
+44,Washington County,Treatment Court (TxC),Tri County Drug Court Clerk,Mirna Martin,mmartin@payette.idcourts.gov,
+44,Washington County,Shielded Records,,Jamie Young,jyoung@washington.idcourts.net,(208) 414-2232
+44,Washington County,Shielded Records,,Candice Schimmel,cschimmel@washington.idcourts.net,(208) 414-2232
+44,Washington County,Shielded Records,,Cindy Erickson,cerickson@washington.idcourts.net,(208) 414-2232
+44,Washington County,Juvenile Rule 10,Court Clerk,Jamie Young,jyoung@washington.idcourts.net,208-414-2232
+44,Washington County,Juvenile Rule 10,Court Clerk,Candice Schimmel,cschimmel@washington.idcourts.net,
+44,Washington County,Juvenile Rule 10,Court Clerk,Cindy Erickson,cerickson@washington.idcourts.net,
+44,Washington County,Juvenile Rule 10,Juvenile Probation,,jsanchez@washingtoncountyid.gov,
+44,Washington County,Juvenile Rule 10,Juvenile Probation,,dstender@washingtoncountyid.gov,
+44,Washington County,Juvenile Rule 10,Juvenile Public Defender,,,
+44,Washington County,Juvenile Rule 10,Juvenile Prosecutor,,wcpaefile@washingtoncountyid.gov,
+44,Washington County,Juvenile Rule 10,IDHW Region,,,

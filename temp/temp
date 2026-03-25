@@ -1,0 +1,116 @@
+Here is the current comprehensive plan for your review. This plan incorporates all requirements, user flows, and technical constraints discussed so far, and is structured for easy review and adjustment.
+
+---
+
+## Plan: Python Portable GUI App for Clerk Contact Report Generation & Documentation
+
+This project will deliver a portable, offline-capable Python (PyQt + PyQtDarkTheme) Windows GUI application for generating Master Clerk Contact List reports (PDF/DOCX) from a user-selected CSV, managing output/backup directories, and providing documentation and change request features. The app is designed to run from a USB drive with no internet connection.
+
+---
+
+### 1. Core Report Generation Workflow
+
+1. **Launch & Theme**
+   - User launches the app (PyQt + PyQtDarkTheme GUI).
+   - App uses a modern dark interface.
+
+2. **CSV Selection**
+   - User selects a CSV file (file picker dialog).
+   - App validates structure and required columns.
+
+3. **Output Directory Selection**
+   - User selects an output directory (folder picker dialog).
+
+4. **Output File Handling**
+   - If output files (PDF/DOCX) exist in the output directory:
+     - Prompt: Delete or back up.
+     - If backup: Move files to backup directory (inside output dir), increment filename if needed.
+
+5. **Report Generation**
+   - App generates the report in both PDF and DOCX formats, following the provided PDF specification.
+   - If DOCX cannot match PDF layout exactly, document limitations in README.
+
+6. **Completion**
+   - Notify user of completion and output location.
+
+---
+
+### 2. Documentation & Change Request Features
+
+1. **Documentation Folder**
+   - Create a dedicated folder (system_documentation/) in the app folder for:
+     - System design specifications
+     - Recommendations for improvement
+     - Updated report specifications
+
+2. **Documentation Access**
+   - Add a button in the GUI to open this documentation folder (opens in Windows Explorer).
+
+3. **Change Request Submission**
+   - Add a "Submit Change Request" button:
+     - On click, show a multiline text field with a prompt for the user to describe desired changes.
+     - On submit, append the request (with timestamp) to a change_requests.txt file in the documentation folder.
+
+4. **Settings Dialog**
+   - Add a settings dialog to allow the user to set default output and backup locations (overridable per run).
+
+---
+
+### 3. Functional Requirements
+
+- **GUI**: PyQt with PyQtDarkTheme for a modern dark interface.
+- **CSV Input**: File picker, validation.
+- **Report Generation**: Strictly follow PDF spec for both PDF and DOCX outputs.
+- **Output/Backup Management**: Prompt, move, rename as needed. Backup dir is always inside output dir.
+- **Documentation Folder**: Create if missing, open via button.
+- **Change Requests**: Multiline input, append to file with timestamp.
+- **Settings**: Dialog for default output/backup locations.
+- **Offline/Portable**: All settings, logs, and generated files are stored in the app folder for full portability. No internet required.
+- **Distribution**: Single-file Windows executable (PyInstaller) for USB drive use.
+
+---
+
+### 4. Non-Functional Requirements
+
+- **Platform**: Windows 10/11, Python 3.9+.
+- **Dependencies**: PyQt, PyQtDarkTheme, reportlab, python-docx, etc. All must be bundled for offline use.
+- **Performance**: Handle large CSVs efficiently.
+- **Robustness**: Graceful error handling.
+- **Extensibility**: Modular code for easy updates.
+
+---
+
+### 5. Verification
+
+1. Test all user flows: report generation, output/backup handling, documentation folder access, and change request submission.
+2. Confirm PDF output matches the provided specification.
+3. Confirm DOCX output is as close as possible to PDF.
+   - If DOCX cannot match PDF layout exactly, document limitations in README.
+4. Validate documentation folder and change request file creation/updates.
+5. Confirm app runs fully from USB with no internet or external dependencies.
+
+---
+
+### 6. Decisions
+
+- PyQt + PyQtDarkTheme is the GUI stack.
+- All documentation and change requests are stored in system_documentation/ in the app folder.
+- GUI provides direct access to documentation and change request submission.
+- All app data is stored locally for portability.
+- Distribution is a PyInstaller single-file executable.
+- Documentation is in Markdown format.
+- Backup directory is always inside the output directory.
+
+---
+
+### 7. Further Considerations
+
+1. Document any limitations in DOCX layout matching.
+2. Optionally, allow user to view submitted change requests in the app.
+3. README should include USB/offline usage instructions and dependency bundling notes.
+
+---
+
+**Next Steps:**
+- Please review this plan and suggest any changes.
+- If you want to adjust the report specification, let me know your desired changes and I will update the requirements and documentation accordingly.
